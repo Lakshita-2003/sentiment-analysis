@@ -6,7 +6,7 @@ The project is deployed as an interactive **Streamlit web app**.
 ---
 
 ## 🚀 Live Demo
-👉 (Add your Streamlit Cloud link here after deployment)
+👉 https://sentiment-analysis-1000.streamlit.app
 
 ---
 
